@@ -6,8 +6,7 @@ import java.util.Scanner;
  * Clase responsable de toda la interacción con el usuario por consola.
  * Pide el IBAN, muestra el resultado y gestiona el bucle de repetición.
  *
- * @author TuNombre
- * @version 1.0
+ * @author DanielP
  */
 public class ConsolaUI {
 
