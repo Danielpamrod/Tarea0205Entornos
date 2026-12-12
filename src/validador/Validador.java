@@ -9,8 +9,7 @@ import java.math.BigInteger;
  * al final y convertir las letras a números (A=10, B=11, ..., Z=35).
  * </p>
  *
- * @author TuNombre
- * @version 1.0
+ * @author DanielP
  */
 public class Validador {
 
