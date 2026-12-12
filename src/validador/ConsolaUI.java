@@ -39,9 +39,9 @@ public class ConsolaUI {
             boolean esValido = validador.validar(iban);
 
             if (esValido) {
-                System.out.println("✅ El IBAN es CORRECTO.");
+                System.out.println("El IBAN es CORRECTO.");
             } else {
-                System.out.println("❌ El IBAN NO es válido.");
+                System.out.println("El IBAN NO es válido.");
             }
 
             continuar = preguntarContinuar();

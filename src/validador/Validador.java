@@ -62,7 +62,7 @@ public class Validador {
 
     /**
      * Aplica el algoritmo estándar módulo 97 para verificar los dígitos
-     * de control del IBAN.
+     * de control del IBAN. (se divide el número entre 97, tiene que dar resto 1)
      *
      * @param iban IBAN ya normalizado y con formato validado.
      * @return {@code true} si el resto de la división entre 97 es 1.

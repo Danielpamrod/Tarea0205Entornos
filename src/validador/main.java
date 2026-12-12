@@ -4,8 +4,7 @@ package validador;
  * Punto de entrada del programa ValidadorIBAN.
  * Se encarga únicamente de arrancar la interfaz de consola.
  *
- * @author TuNombre
- * @version 1.0
+ * @author DanielP
  */
 public class main {
 
